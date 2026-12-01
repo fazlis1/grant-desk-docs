@@ -50,6 +50,6 @@ Grant Desk also offers four read-only tools (list applications, read one, read t
 
 ## Questions
 
-Grant Desk was built by an independent developer for Atlassian's Codegeist 2026 hackathon. It makes no claim of certification or legal compliance. If you have a question about your data, write to the contact address on the app's Marketplace listing.
+Grant Desk was built by an independent developer for Atlassian's Codegeist 2026 hackathon. It makes no claim of certification or legal compliance. If you have a question about your data, write to grant.desk@outlook.com.
 
 <!-- For the developer: facts about Forge storage checked on developer.atlassian.com on 27 Nov 2026 (storage-reference and hosted-storage-data-lifecycle pages). The two pages do not agree perfectly on retention after uninstall (28 days on one, "the SOC 2 retention period" on the other); this page uses the stated 28 days. Re-check before the Marketplace listing. -->
